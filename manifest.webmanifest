@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "ReadNoir",
+  "short_name": "ReadNoir",
+  "description": "Leitor de EPUB com voz e legenda em outro idioma.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": ["books", "education"],
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icones/icone-mascara-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "capturas/celular-ouvir.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Ouvindo em inglês com legenda em português" },
+    { "src": "capturas/pc-estante.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "A estante no computador" }
+  ],
+  "share_target": {
+    "action": "./receber",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": { "files": [{ "name": "livro", "accept": ["application/epub+zip", ".epub"] }] }
+  },
+  "file_handlers": [{ "action": "./", "accept": { "application/epub+zip": [".epub"] } }]
+}
