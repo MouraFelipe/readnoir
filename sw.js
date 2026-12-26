@@ -1,24 +1,19 @@
 /* Guarda o app no aparelho, para abrir sem internet, e recebe livros pelo menu Compartilhar.
    Ao mudar qualquer arquivo da lista, suba o número da versão. */
-const VERSAO = 'readnoir-1', RECEBIDOS = 'readnoir-recebidos';
+const VERSAO = 'readnoir-2', RECEBIDOS = 'readnoir-recebidos';
 const ARQUIVOS = [
   './',
   'instalar.js',
   'manifest.webmanifest',
   'vendor/purify.min.js',
-  'fontes/fontes.css',
+  'fontes/letras.css',
   'fontes/literata.woff2',
   'fontes/literata-ext.woff2',
   'fontes/literata-italico.woff2',
   'fontes/literata-ext-italico.woff2',
-  'fontes/sofia-sans-400.woff2',
-  'fontes/sofia-sans-500.woff2',
-  'fontes/sofia-sans-600.woff2',
-  'fontes/sofia-sans-700.woff2',
-  'fontes/sofia-sans-800.woff2',
-  'fontes/sofia-sans-extra-condensed-600.woff2',
-  'fontes/sofia-sans-extra-condensed-700.woff2',
-  'fontes/sofia-sans-extra-condensed-800.woff2',
+  'fontes/figtree.woff2',
+  'fontes/figtree-ext.woff2',
+  'livros/lista.json',
   'icones/icone.svg',
   'icones/icone-192.png',
   'icones/icone-512.png'

@@ -16,8 +16,9 @@
     { "src": "icones/icone-mascara-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "screenshots": [
+    { "src": "capturas/celular-biblioteca.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "A biblioteca de capas" },
     { "src": "capturas/celular-ouvir.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Ouvindo em inglês com legenda em português" },
-    { "src": "capturas/pc-estante.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "A estante no computador" }
+    { "src": "capturas/pc-estante.png", "sizes": "1280x800", "type": "image/png", "form_factor": "wide", "label": "A biblioteca no computador" }
   ],
   "share_target": {
     "action": "./receber",
